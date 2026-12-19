@@ -1,0 +1,4 @@
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Horizon.weighted_entry' depends on axioms: [propext, Quot.sound]
+'Horizon.section_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: horizon Ricci jets in D = 5, 6, 7, 9, conjugation and operator identities
